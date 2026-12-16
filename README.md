@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/app-logo.png" alt="¿Qué comemos?" width="160">
+
 # ¿Qué comemos?
 
 **Recetas, planificación semanal, Alacena y compras en un solo lugar.**
@@ -31,5 +33,9 @@ Requiere Android 8.0 o superior. El APK se instala fuera de Google Play, por lo 
 - Reconoce el audio de recetas en inglés o español.
 - Traduce las transcripciones inglesas antes de generar el borrador.
 - Muestra una sola vez el resumen de cambios después de actualizar.
+
+## Datos y actualizaciones
+
+La información se guarda primero en el teléfono y la aplicación funciona sin conexión. La sincronización con otros dispositivos es opcional.
 
 Las versiones publicadas en este repositorio son entregas estables. La aplicación puede buscar nuevas versiones aquí y verifica tamaño, firma y SHA-256 antes de instalarlas.
