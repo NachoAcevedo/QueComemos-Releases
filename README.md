@@ -1,15 +1,35 @@
-# ¿Qué comemos? — Descargas
+<div align="center">
 
-Repositorio público de versiones instalables de **¿Qué comemos?**.
+# ¿Qué comemos?
+
+**Recetas, planificación semanal, Alacena y compras en un solo lugar.**
+
+[![Última versión estable](https://img.shields.io/github/v/release/NachoAcevedo/QueComemos-Releases?label=descargar)](https://github.com/NachoAcevedo/QueComemos-Releases/releases/latest)
+
+</div>
+
+## Qué hace
+
+- Organiza recetas, ingredientes, guarniciones y salsas.
+- Planifica los próximos siete días manualmente o con la ruleta automática.
+- Calcula la lista de compras a partir del plan y de lo disponible en la Alacena.
+- Incluye recordatorios, sincronización opcional entre dispositivos e importación de recetas compartidas.
+- Funciona primero con los datos guardados en el teléfono, incluso sin conexión.
+
+## Descargar
+
+La versión estable más reciente es **0.42.0 — Reconocimiento bilingüe**.
+
+[**Descargar la última versión estable**](https://github.com/NachoAcevedo/QueComemos-Releases/releases/latest)
+
+Requiere Android 8.0 o superior. El APK se instala fuera de Google Play, por lo que Android puede solicitar autorización para instalar aplicaciones desde el navegador o gestor de archivos.
 
 ## Última versión
 
 ### 0.42.0 — Reconocimiento bilingüe
 
 - Reconoce el audio de recetas en inglés o español.
-- Traduce las transcripciones inglesas antes de extraer la receta.
+- Traduce las transcripciones inglesas antes de generar el borrador.
 - Muestra una sola vez el resumen de cambios después de actualizar.
 
-[Descargar la versión más reciente](https://github.com/NachoAcevedo/QueComemos-Releases/releases/latest)
-
-La aplicación valida la versión, el tamaño, la firma y la huella SHA-256 antes de instalar una actualización.
+Las versiones publicadas en este repositorio son entregas estables. La aplicación puede buscar nuevas versiones aquí y verifica tamaño, firma y SHA-256 antes de instalarlas.
