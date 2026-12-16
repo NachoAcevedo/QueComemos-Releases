@@ -20,7 +20,7 @@
 
 ## Descargar
 
-La versión estable más reciente es **0.42.0 — Reconocimiento bilingüe**.
+La versión estable más reciente es **0.43.0 — Importación mejorada**.
 
 [**Descargar la última versión estable**](https://github.com/NachoAcevedo/QueComemos-Releases/releases/latest)
 
@@ -28,11 +28,11 @@ Requiere Android 8.0 o superior. El APK se instala fuera de Google Play, por lo 
 
 ## Última versión
 
-### 0.42.0 — Reconocimiento bilingüe
+### 0.43.0 — Importación mejorada
 
-- Reconoce el audio de recetas en inglés o español.
-- Traduce las transcripciones inglesas antes de generar el borrador.
-- Muestra una sola vez el resumen de cambios después de actualizar.
+- Recupera mejor el título y los ingredientes desde el audio del video.
+- Genera pasos aunque la receta no figure en la descripción.
+- Conserva la portada disponible y mejora los textos posteriores a una actualización.
 
 ## Datos y actualizaciones
 
