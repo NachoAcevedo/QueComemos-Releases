@@ -20,7 +20,7 @@
 
 ## Descargar
 
-La versión estable más reciente es **0.43.0 — Importación mejorada**.
+La versión estable más reciente es **0.43.1 — Actualizaciones automáticas**.
 
 [**Descargar la última versión estable**](https://github.com/NachoAcevedo/QueComemos-Releases/releases/latest)
 
@@ -28,11 +28,11 @@ Requiere Android 8.0 o superior. El APK se instala fuera de Google Play, por lo 
 
 ## Última versión
 
-### 0.43.0 — Importación mejorada
+### 0.43.1 — Actualizaciones automáticas
 
-- Recupera mejor el título y los ingredientes desde el audio del video.
-- Genera pasos aunque la receta no figure en la descripción.
-- Conserva la portada disponible y mejora los textos posteriores a una actualización.
+- Continúa la instalación después de conceder el permiso solicitado por Android.
+- Permite que las actualizaciones posteriores se instalen en segundo plano cuando Android lo autoriza.
+- Evita mostrar cancelaciones normales como errores y reutiliza el APK ya verificado.
 
 ## Datos y actualizaciones
 
